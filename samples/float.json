@@ -1,0 +1,7 @@
+{
+  "donor": {"id": "Pat", "citizen_or_resident": true},
+  "split_years": [],
+  "gifts": [{"date": "2026-02-10", "donee": "Alex", "relation": "other", "kind": "cash", "paid_to": "donee", "amount": 25000.5}],
+  "qtp_elections": [],
+  "stated": {}
+}

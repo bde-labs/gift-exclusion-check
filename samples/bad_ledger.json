@@ -1,0 +1,17 @@
+{
+  "donor": {"id": "Pat", "citizen_or_resident": true, "date_of_death": "2028-03-01"},
+  "spouse": {"id": "Sam", "us_citizen": true, "citizen_or_resident": true, "married_from": "2015-01-01"},
+  "split_years": [2026],
+  "gifts": [
+    {"date": "2026-04-01", "donee": "Ann", "relation": "other", "kind": "cash", "paid_to": "donee", "amount": "30000"},
+    {"date": "2026-04-02", "donee": "Bob", "relation": "other", "kind": "cash", "paid_to": "donee", "amount": "40000"},
+    {"date": "2027-01-15", "donee": "Cy", "relation": "other", "kind": "tuition", "paid_to": "donee", "amount": "45000"},
+    {"date": "2027-06-01", "donee": "Max", "relation": "other", "kind": "qtp", "paid_to": "qtp", "amount": "100000"}
+  ],
+  "qtp_elections": [{"year": 2027, "donee": "Max", "elected_amount": "100000", "line_b": false, "attachment": true}],
+  "stated": {
+    "2026": {"per_donee_taxable": {"Ann": "0", "Bob": "21000"}, "total_taxable": "1000", "credit_used": "180"},
+    "2027": {"per_donee_taxable": {"Cy": "0", "Max": "0"}, "total_taxable": "0", "credit_used": "0"},
+    "estate_inclusion_qtp": "0"
+  }
+}
