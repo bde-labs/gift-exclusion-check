@@ -1,0 +1,15 @@
+{
+  "donor": {"id": "Pat", "citizen_or_resident": true},
+  "split_years": [],
+  "gifts": [
+    {"date": "2025-03-01", "donee": "Max", "relation": "other", "kind": "qtp", "paid_to": "qtp", "amount": "100000"},
+    {"date": "2026-02-10", "donee": "Alex", "relation": "other", "kind": "cash", "paid_to": "donee", "amount": "20000"},
+    {"date": "2026-08-15", "donee": "Max", "relation": "other", "kind": "tuition", "paid_to": "institution", "amount": "40000"}
+  ],
+  "qtp_elections": [{"year": 2025, "donee": "Max", "elected_amount": "95000"}],
+  "stated": {
+    "2025": {"per_donee_taxable": {"Max": "5000"}, "total_taxable": "5000", "credit_used": "900"},
+    "2026": {"per_donee_taxable": {"Alex": "1000"}, "total_taxable": "1000", "credit_used": "180"},
+    "2027": {"per_donee_taxable": {}, "total_taxable": "0", "credit_used": "0"}
+  }
+}
